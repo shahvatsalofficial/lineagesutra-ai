@@ -1,5 +1,9 @@
 ---
 description: LineageSutra AI safety and evidence-first boundaries
-alwaysApply: false
+alwaysApply: true
 ---
+
+Every terminal command must finish within 1-2 minutes. Split longer work. Stop a hung command at 2 minutes.
 Read AGENTS.md and docs/STATUS.md. Do not run production SQL. Unknown dialects are unverified. Human approval required for edits, network, and tools. Maintainer: Vatsal Shah.
+
+Track work in JIRA project `OSC` on `https://vatsalshahofficial.atlassian.net` only. Do not use ClickUp. Do not paste steering into JIRA.

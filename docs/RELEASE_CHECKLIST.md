@@ -12,3 +12,5 @@
 - [ ] API/data-schema backward compatibility reviewed.
 - [ ] No production database access by default; authenticated remote hosting independently audited.
 - [ ] Limitations in README and landing page match actual capabilities.
+
+Track work in JIRA project `OSC` only. Comment the `OSC` issue after merge or release. Transition to Done only when acceptance is true. Do not use ClickUp.
